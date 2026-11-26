@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Keep reviewer repository code-only.
+data/
+models/
+outputs/
+source_data/
+*.pt
+*.pth
+*.ckpt
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+*.csv
+*.parquet
+*.feather
